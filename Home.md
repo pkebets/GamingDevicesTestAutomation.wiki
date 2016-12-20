@@ -13,8 +13,8 @@ Run functional black-box test from a CI server on the xBox One.
 7. Assert that stream has started
 
 # Challenges
-1. How to assess objects by objectID or name and not by X,Y coordinates?
-2. How to identify & select objects by objectID in the xBox apps?
+1. How to access objects by objectID or name and not by X,Y coordinates?
+2. How to identify & select objects by objectID/name in the xBox apps?
 3. How to trigger object events?
 4. How to assert object's state?
 5. How to assert video stream?
