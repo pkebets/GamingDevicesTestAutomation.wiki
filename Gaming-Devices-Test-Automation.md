@@ -28,3 +28,4 @@ Netflix seem to have in-house solutions for ([Automated Testing on Devices](http
 2. Use controller APIs in similar way as android/iOS apps do for controlling console
 	CompanionUtil library for Android/IOS to interact with the gaming console
 3. Intercept console's server calls for assertion and command injections via router, i.e. https://www.dd-wrt.com/site/
+4. can we use (or extend) Selenium for xBox One automation? Since xBox is ([UWP](https://msdn.microsoft.com/windows/uwp/get-started/whats-a-uwp#related-topics)) platform.
