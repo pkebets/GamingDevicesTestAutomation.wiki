@@ -1,7 +1,7 @@
-This project is to research test automation options for xBox One.
+This project is to research test automation options for xBox One and PS4
 
 # Goal
-Run functional black-box test from a CI server on the xBox One.
+Run functional black-box test from a CI server on the xBox One and PS4
 
 # Use case:
 1. Search for an app, i.e. Netflix, Amazon Video or MLB.TV
@@ -13,8 +13,8 @@ Run functional black-box test from a CI server on the xBox One.
 7. Assert that stream has started
 
 # Challenges
-1. How to access objects by objectID or name and not by X,Y coordinates?
-2. How to identify & select objects by objectID/name in the xBox apps?
+1. How to access objects on a device by objectID or name and not by X,Y coordinates?
+2. How to identify & select objects by objectID/name in the app?
 3. How to trigger object events?
 4. How to assert object's state?
 5. How to assert video stream?
@@ -22,6 +22,9 @@ Run functional black-box test from a CI server on the xBox One.
 # What's out there
 Netflix seem to have in-house solutions for ([Automated Testing on Devices](http://techblog.netflix.com/2016/08/automated-testing-on-devices.html)).
 
-
-
 # Approaches 
+1. Emulate controller
+	https://github.com/360Controller/360Controller/
+2. Use controller APIs in similar way as android/iOS apps do for controlling console
+	CompanionUtil library for Android/IOS to interact with the gaming console
+3. Intercept console's server calls for assertion and command injections via router, i.e. https://www.dd-wrt.com/site/
