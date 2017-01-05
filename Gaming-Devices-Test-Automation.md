@@ -18,6 +18,9 @@ Run functional black-box test from a CI server on the xBox One and PS4
 3. How to trigger object events?
 4. How to assert object's state?
 5. How to assert video stream?
+6. Can xBox be virtualized? To run xBox tests on emulated device, instead of physical xBox device.
+ 1. Can tests written to run on xBox One hardware run on [Windows 10 xBox](http://support.xbox.com/en-US/browse/xbox-on-windows)?
+7. Can PS4 be virtualized?
 
 # What's out there
 Netflix seem to have in-house solutions for ([Automated Testing on Devices](http://techblog.netflix.com/2016/08/automated-testing-on-devices.html)).
